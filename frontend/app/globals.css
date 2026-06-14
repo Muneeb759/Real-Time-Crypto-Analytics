@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  background-color: #ffffff;
+  color: #111827;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.card {
+  @apply bg-white border border-border rounded-2xl p-5 shadow-card;
+}
+
+.section-title {
+  @apply text-lg font-semibold text-ink mb-3;
+}
+
+.pill {
+  @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium;
+}
+
+.btn-primary {
+  @apply bg-accent text-white font-medium px-4 py-2 rounded-lg
+         hover:bg-indigo-500 transition-colors disabled:opacity-50;
+}
+
+.btn-outline {
+  @apply border border-border bg-white text-ink font-medium px-4 py-2 rounded-lg
+         hover:bg-muted transition-colors disabled:opacity-50;
+}
+
+.input {
+  @apply w-full border border-border rounded-lg px-3 py-2 text-sm bg-white
+         focus:outline-none focus:ring-2 focus:ring-accent/30;
+}
